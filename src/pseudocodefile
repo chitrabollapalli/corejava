@@ -1,4 +1,4 @@
-// I want to write basic pseudocode
+// 1.I want to write basic pseudocode
 
 START
 READ input
@@ -8,7 +8,7 @@ PRINT Output
 END
 ===================
 
-//Common Keywords
+//2.Common Keywords
 
 START
 ENO
@@ -19,8 +19,28 @@ IF/ELSE
 WHILE
 FOR
 =====================
+//3. Print All Numbers 1 to N
+Using For Loop
+START
+READ N
+FOR i<- 1 TO N
+PRINT i
+END FOR
+END
+===============
 
-// Addition of two Numbers A and B
+4.Using WHILE LOOP Print 1 to N
+START
+READ N
+SET i=1
+WHILE i<=N
+PRINT i
+INCREMENT BY 1
+END WHILE
+END
+=============
+
+//5. Addition of two Numbers A and B
 
 START
 READ Number1, Number2
@@ -30,16 +50,69 @@ SET Sum=Number1+Number2
 PRINT Sum
 END
 ============
-
-// Even or Odd Numbers
+//6.IF - ELSE
+//# Even or Odd Numbers
 
 START
 READ Number
 
-IF Number moduler divided by 2
+IF Number module divided by 2
 
 PRINT "Even"
  ELSE
  PRINT "ODD"
+ ==============
+ //7.Given numbers print only Even and odd Numbers
+
+ START
+ READ List of Numbers
+ for Each Number in the list
+ IF number mod 2 equals o THEN
+ PRINT number + "is EVEN"
+ ELSE
+ PRINT number + "is ODD"
+ ENDIF
+ ENDFOR
+ END
 
  =====================
+
+ //8. Given list of numbers i want to print oneside Even numbers After odd Numbers
+
+ START
+ READ List of numbers
+ PRINT Numbers "EVEN"
+ FOR Each number in number
+ IF number MODULE is divisible by 2
+ ELSE
+ PRINT Numbers "ODD"
+ ENDIF
+ ENDFOR
+ END
+ =================================
+
+ //# 9.Print Greatest Number in two numbers
+
+ START
+ READ number1
+ READ number2
+
+ IF number1>number2 THEN
+ PRINT number1
+ ELSE
+ PRINT number2
+ IF END
+ END
+ =========================
+// 10.In group of numbers find highest number
+
+START
+READ List of numbers
+READ FirstNumber in Array with max
+FOR Length of Array
+IF Array Of Number is Greater Than Max THEN
+SET Max Equals to Array of Number
+END IF
+END FOR
+PRINT MAX
+END
