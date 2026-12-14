@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="4caa1d14-9d93-4db4-95a1-36a8c3f28e7b" name="Changes" comment="fundamentals">
       <change afterPath="$PROJECT_DIR$/java7/src/com/java/datatypes/PrimitiveTypes.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
