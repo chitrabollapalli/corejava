@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4caa1d14-9d93-4db4-95a1-36a8c3f28e7b" name="Changes" comment="fundamentals">
+      <change afterPath="$PROJECT_DIR$/java7/src/com/java/datatypes/DataTypeConversion.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/java7/src/com/java/datatypes/PrimitiveDataTypeDemo.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/java7/src/com/java/datatypes/PrimitiveTypes.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/java7/src/com/java/datatypes/ProductDetails.java" afterDir="false" />
@@ -53,6 +54,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.CodingStandards.executor": "Run",
+    "Application.DataTypeConversion.executor": "Run",
     "Application.Greeting.executor": "Run",
     "Application.Main.executor": "Run",
     "Application.PrimitiveData.executor": "Run",
@@ -86,13 +88,13 @@
       <recent name="D:\java_work\corejava" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.ProductDetails">
-    <configuration name="CodingStandards" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.java.fundamentals.CodingStandards" />
+  <component name="RunManager" selected="Application.DataTypeConversion">
+    <configuration name="DataTypeConversion" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.java.datatypes.DataTypeConversion" />
       <module name="corejava" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.java.fundamentals.*" />
+          <option name="PATTERN" value="com.java.datatypes.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -154,11 +156,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.DataTypeConversion" />
         <item itemvalue="Application.ProductDetails" />
         <item itemvalue="Application.PrimitiveDataTypeDemo" />
         <item itemvalue="Application.PrimitiveTypes" />
         <item itemvalue="Application.StudentMarks" />
-        <item itemvalue="Application.CodingStandards" />
       </list>
     </recent_temporary>
   </component>
